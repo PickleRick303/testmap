@@ -1,0 +1,74 @@
+.app-shell {
+  position: fixed;
+  inset: 0;
+  overflow: hidden;
+  background: #05070d;
+}
+
+.hud {
+  position: absolute;
+  z-index: 1;
+  top: 24px;
+  left: 24px;
+  width: min(420px, calc(100vw - 48px));
+  padding: 20px;
+  border: 1px solid rgb(255 255 255 / 14%);
+  border-radius: 18px;
+  color: #f8fafc;
+  background: rgb(5 7 13 / 78%);
+  box-shadow: 0 22px 70px rgb(0 0 0 / 38%);
+  backdrop-filter: blur(14px);
+}
+
+.hud h1 {
+  margin: 4px 0 10px;
+  font-size: clamp(32px, 6vw, 56px);
+  line-height: 0.95;
+  letter-spacing: -0.06em;
+}
+
+.hud p {
+  margin: 0;
+  color: #cbd5e1;
+}
+
+.eyebrow {
+  color: #8dd7ff;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+.hud .hint {
+  margin-top: 16px;
+  color: #94a3b8;
+  font-size: 14px;
+}
+
+.tooltip {
+  position: fixed;
+  z-index: 2;
+  top: 0;
+  left: 0;
+  pointer-events: none;
+  display: grid;
+  gap: 4px;
+  padding: 10px 12px;
+  border: 1px solid rgb(255 255 255 / 16%);
+  border-radius: 10px;
+  color: #f8fafc;
+  background: rgb(15 23 42 / 88%);
+  box-shadow: 0 16px 40px rgb(0 0 0 / 35%);
+  backdrop-filter: blur(12px);
+}
+
+.tooltip strong {
+  font-size: 15px;
+  line-height: 1;
+}
+
+.tooltip span {
+  color: #cbd5e1;
+  font-size: 12px;
+}
